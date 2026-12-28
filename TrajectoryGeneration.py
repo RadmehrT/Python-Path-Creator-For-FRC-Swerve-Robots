@@ -47,7 +47,7 @@ class TrajectoryGeneration:
         
         
         
-        cfn_numerator = (-(p0y - p1y) * (dx)) + ((p0x - p1x) * (dy) * ((math.pow(dy, 2)) + (math.pow(dx, 2)))) 
+        cfn_numerator = ((-(p0y - p1y) * (dx)) + ((p0x - p1x) * (dy))) * ((math.pow(dy, 2)) + (math.pow(dx, 2)))
         
         # check around line 65 in graph to figure out what this is
         cfn_denominator = (math.sqrt(math.pow(dy, 2) + math.pow(dx, 2)))*(math.pow((((-1 * ((p0x - p1x)) * (dx)) - (p0y - p1y) * (dy))), 2)) 

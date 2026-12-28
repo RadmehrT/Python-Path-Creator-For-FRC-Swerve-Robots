@@ -536,15 +536,8 @@ def stitch_trajectories_to_waypoints(trajectories: list[dict]) -> list[dict]:
             stitched.append(traj)
             continue
 
-        local_dx = raw_xs[-1] - raw_xs[0]
-        local_dy = raw_ys[-1] - raw_ys[0]
         global_dx = end_wp["x"] - start_wp["x"]
         global_dy = end_wp["y"] - start_wp["y"]
-
-        if local_dx * global_dx + local_dy * global_dy < 0:
-            raw_xs = list(reversed(raw_xs))
-            raw_ys = list(reversed(raw_ys))
-            headings = list(reversed(headings))
 
         p0x, p0y = raw_xs[0], raw_ys[0]
         p1x, p1y = raw_xs[-1], raw_ys[-1]

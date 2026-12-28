@@ -52,10 +52,11 @@ class pathCreator:
             return []
 
         if steps <= 1:
-            t_values = [lower_t]
+            t_values = [upper_t]
         else:
+            # t runs from P2 (lower) to P0 (upper), so step down to travel P0 -> P2
             dt = (upper_t - lower_t) / (steps - 1)
-            t_values = [lower_t + i * dt for i in range(steps)]
+            t_values = [upper_t - i * dt for i in range(steps)]
 
         start_heading = P0.getHeading()
         end_heading = P2.getHeading()
