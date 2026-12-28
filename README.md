@@ -2,9 +2,7 @@
 
 A Python tool that turns a list of waypoints into a timed path for a swerve drive robot. It generates rotated parabolas between waypoints, estimates how long the path takes, and outputs a position for every 20 ms robot loop.
 
-This project began as an IB Mathematics research paper. My FRC team's third-party pathing library broke a week before a competition, and we were unable to fix it before our season ended. I wrote this to understand the math behind trajectory generation to avoid such failures in the future, and gain a better understanding of the tools used in autonomous pathing creation.
-
-![Example path through four waypoints](docs/example-path.png)
+This project began as an IB Mathematics research paper. My FRC team's third-party pathing library broke a week before a competition, and we were unable to fix it before our season ended. I wrote this to understand the math behind trajectory generation to avoid such failures in the future and gain a better understanding of the tools used in autonomous pathing creation.
 
 ## Features
 
